@@ -86,7 +86,7 @@ def _user_agent() -> str:
     # Allow override via Flask config; otherwise use a sensible default.
     ua = current_app.config.get(
         "GEO_USER_AGENT",
-        "PepeBooking/1.0 (+mailto:info@pepeshows.de)",
+        "PepeBooking/1.0 (+mailto:info@pepeshows.com)",
     )
     return ua
 

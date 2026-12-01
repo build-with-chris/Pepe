@@ -209,7 +209,7 @@ export function ResultStep({ result, onRestart }: { result: BookingResult; onRes
       <div className="booking-result-actions mt-6">
         {result.status === 'error' && (
           <>
-            <a href="mailto:info@pepeshows.de" className="btn btn-secondary mr-3">
+            <a href="mailto:info@pepeshows.com" className="btn btn-secondary mr-3">
               E-Mail senden
             </a>
             <a href="tel:+4915904891419" className="btn btn-secondary mr-3">

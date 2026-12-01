@@ -999,7 +999,7 @@
     },
     "email": {
       "label": "E-Mail",
-      "value": "info@pepeshows.de"
+      "value": "info@pepeshows.com"
     },
     "chat": {
       "label": "Live Chat",
@@ -1386,7 +1386,7 @@
         "title": "E-Mail",
         "description": "Auf E-Mails antworten wir in der Regel innerhalb von 24 Stunden.",
         "button": "E-Mail schreiben",
-        "value": "info@pepeshows.de"
+        "value": "info@pepeshows.com"
       },
       "space": {
         "title": "Space",

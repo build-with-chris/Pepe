@@ -27,4 +27,4 @@ Die Website gibt es auf Deutsch (Standard) und auf Englisch (Adresse mit `?lang=
 
 - Pepe Shows, Maria-Montessori-Str. 4, 81829 München
 - Telefon: +49 159 04891419
-- E-Mail: info@pepeshows.de
+- E-Mail: info@pepeshows.com

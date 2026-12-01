@@ -16,7 +16,7 @@ export function ProfileStatusBanner({
   className = "",
   onEdit,
   onOpenGuidelines,
-  supportEmail = "info@pepeshows.de"
+  supportEmail = "info@pepeshows.com"
 }: ProfileStatusBannerProps) {
   const { t } = useTranslation();
 

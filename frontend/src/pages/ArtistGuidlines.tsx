@@ -103,8 +103,8 @@ const sections: GuideSection[] = [
     icon: HelpCircle,
     title: "Hilfe & Kontakt",
     items: [
-      "Technik / Profil: info@pepeshows.de",
-      "Buchungen / Verträge: info@pepeshows.de",
+      "Technik / Profil: info@pepeshows.com",
+      "Buchungen / Verträge: info@pepeshows.com",
       "Notfälle am Eventtag: Hotline bei bestätigten Buchungen",
     ],
   },
@@ -279,7 +279,7 @@ export default function ArtistGuidlines() {
         <div className="mt-8 text-center">
           <p className="text-xs text-gray-500">
             Stand: {new Date().toLocaleDateString("de-DE")} · Bei Fragen:{' '}
-            <a href="mailto:info@pepeshows.de" className="text-[#D4A574] hover:underline">info@pepeshows.de</a>
+            <a href="mailto:info@pepeshows.com" className="text-[#D4A574] hover:underline">info@pepeshows.com</a>
           </p>
         </div>
       </main>

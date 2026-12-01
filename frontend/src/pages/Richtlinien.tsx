@@ -130,8 +130,8 @@ const sections: GuideSection[] = [
     title: "Hilfe & Kontakt",
     content: (
       <div className="space-y-3 text-gray-300">
-        <p><strong className="text-white">Technik / Profil:</strong> info@pepeshows.de</p>
-        <p><strong className="text-white">Buchungen / Verträge:</strong> info@pepeshows.de</p>
+        <p><strong className="text-white">Technik / Profil:</strong> info@pepeshows.com</p>
+        <p><strong className="text-white">Buchungen / Verträge:</strong> info@pepeshows.com</p>
         <p><strong className="text-white">Notfälle am Eventtag:</strong> Hotline (erscheint bei bestätigten Buchungen)</p>
       </div>
     ),
@@ -184,7 +184,7 @@ export default function Richtlinien() {
         <div className="text-center pt-6 border-t border-white/10">
           <p className="text-sm text-gray-500">
             Stand: {new Date().toLocaleDateString("de-DE")} •
-            Bei Fragen wende dich an <a href="mailto:info@pepeshows.de" className="text-pepe-gold hover:underline">info@pepeshows.de</a>
+            Bei Fragen wende dich an <a href="mailto:info@pepeshows.com" className="text-pepe-gold hover:underline">info@pepeshows.com</a>
           </p>
         </div>
       </div>

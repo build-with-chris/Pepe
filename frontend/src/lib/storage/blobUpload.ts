@@ -109,11 +109,11 @@ function describeUploadFailure(status: number, detail: string): string {
   }
   if (d.includes('storage not configured')) {
     return 'Der Bildspeicher ist gerade nicht erreichbar. Das liegt nicht an deinem Bild. '
-      + 'Bitte versuche es später noch einmal oder melde dich bei info@pepeshows.de.';
+      + 'Bitte versuche es später noch einmal oder melde dich bei info@pepeshows.com.';
   }
   if (status >= 500) {
     return 'Beim Hochladen ist auf unserer Seite etwas schiefgelaufen. '
-      + 'Bitte versuche es noch einmal oder melde dich bei info@pepeshows.de.';
+      + 'Bitte versuche es noch einmal oder melde dich bei info@pepeshows.com.';
   }
   return `Upload fehlgeschlagen (${status}): ${detail}`;
 }

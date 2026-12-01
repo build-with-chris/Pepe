@@ -161,7 +161,7 @@ export default function Mediamaterial() {
           <h2 className="display-2 mb-8">Benötigst du weitere Informationen?</h2>
           <div className="hero-actions">
             <Button asChild size="xl" className="btn-primary">
-              <a href="mailto:info@pepeshows.de">
+              <a href="mailto:info@pepeshows.com">
                 Kontakt aufnehmen
               </a>
             </Button>

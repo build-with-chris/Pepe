@@ -42,7 +42,7 @@ import SEO, { pageSEO } from '@/components/SEO';
 
 const PHONE = '+49 159 04891419';
 const PHONE_HREF = 'tel:+4915904891419';
-const MAIL = 'info@pepeshows.de';
+const MAIL = 'info@pepeshows.com';
 const MAPS =
   'https://www.google.com/maps/place/Pepe+Dome+im+Theatron+im+Ostpark/@48.1119726,11.640768,17z/data=!3m1!4b1!4m6!3m5!1s0x479ddfe1623e7b83:0x8f776b2413dcab9e!8m2!3d48.1119726!4d11.6433429';
 
@@ -70,7 +70,7 @@ const CONTACTS = [
     roleFallback: 'Anfragen, Details und Vertrag',
     forKey: 'kontakt.person.christoph.for',
     forFallback: 'Angebot, Termin, Konditionen und alles Schriftliche.',
-    mail: 'info@pepeshows.de',
+    mail: 'info@pepeshows.com',
     phone: '+49 159 04891419',
     phoneHref: 'tel:+4915904891419',
   },
