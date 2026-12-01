@@ -235,7 +235,7 @@ export default function Pressemappe() {
                 </p>
                 <p className="flex items-center gap-2">
                   <Globe className="h-5 w-5 text-pepe-gold" />
-                  pepeshows.de
+                  pepeshows.com
                 </p>
               </div>
             </div>

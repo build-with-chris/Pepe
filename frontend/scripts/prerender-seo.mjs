@@ -11,7 +11,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-const BASE_URL = 'https://www.pepeshows.de'
+const BASE_URL = 'https://www.pepeshows.com'
 const OG_IMAGE = `${BASE_URL}/images/og-image.jpg`
 const DEFAULT_TITLE = 'Pepe Shows - Artistenagentur & Show-Booking aus München'
 

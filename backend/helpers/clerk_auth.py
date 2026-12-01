@@ -21,7 +21,7 @@ except ImportError:
 
 # Clerk JWKS URL comes from the environment so switching between the Clerk
 # development and production instance never requires a code change.
-# Example: https://clerk.pepeshows.de/.well-known/jwks.json
+# Example: https://clerk.pepeshows.com/.well-known/jwks.json
 #
 # Bewusst ohne Fallback auf die Dev-Instanz: Ein hartkodierter Default lässt den
 # Wechsel auf Production stillschweigend gegen die Testinstanz laufen, statt
@@ -43,7 +43,7 @@ def get_jwks_client():
     if not CLERK_JWKS_URL:
         raise RuntimeError(
             "CLERK_JWKS_URL is not configured. Set it to the JWKS endpoint of the "
-            "Clerk instance, e.g. https://clerk.pepeshows.de/.well-known/jwks.json"
+            "Clerk instance, e.g. https://clerk.pepeshows.com/.well-known/jwks.json"
         )
     if _jwks_client is None:
         current_app.logger.info(

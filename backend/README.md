@@ -59,7 +59,7 @@ http://localhost:5000/api-docs/
 
 Das **Frontend** wird aktuell als moderne Single Page App mit **React** entwickelt.  
 Hier entstehen Schritt für Schritt Wizard, Artist-Login und das Admin-Dashboard.
-Die Anwendung ist bereits in Production unter [pepeshows.de](https://pepeshows.de)
+Die Anwendung ist bereits in Production unter [pepeshows.com](https://www.pepeshows.com)
 
 ---
 
@@ -149,7 +149,7 @@ Die Clerk-Rolle in `public_metadata` ist rein informativ (Frontend-Anzeige).
 
 | Variable | Zweck |
 | --- | --- |
-| `CLERK_JWKS_URL` | JWKS-Endpoint der aktiven Clerk-Instanz, z. B. `https://clerk.pepeshows.de/.well-known/jwks.json`. **Pflicht** — ohne diesen Wert schlägt jede Token-Verifikation fehl. Ein Instanzwechsel (Dev → Production) erfordert damit keine Codeänderung. |
+| `CLERK_JWKS_URL` | JWKS-Endpoint der aktiven Clerk-Instanz, z. B. `https://clerk.pepeshows.com/.well-known/jwks.json`. **Pflicht** — ohne diesen Wert schlägt jede Token-Verifikation fehl. Ein Instanzwechsel (Dev → Production) erfordert damit keine Codeänderung. |
 | `DATABASE_URL` | Postgres-Verbindung (leer ⇒ lokales SQLite) |
 | `SECRET_KEY` | nur Flask-interne Signierung, **nicht** für Auth |
 | `CORS_ORIGINS` | Komma-separierte erlaubte Origins (Wildcards erlaubt) |

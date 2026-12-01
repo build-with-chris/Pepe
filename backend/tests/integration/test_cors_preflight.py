@@ -12,7 +12,7 @@ schicken begann.
 import pytest
 
 
-ORIGIN = 'https://www.pepeshows.de'
+ORIGIN = 'https://www.pepeshows.com'
 
 # Die Header, die das Frontend beim Absenden einer Anfrage tatsaechlich setzt.
 WIZARD_HEADERS = ['content-type', 'idempotency-key']

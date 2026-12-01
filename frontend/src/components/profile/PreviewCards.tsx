@@ -100,7 +100,7 @@ export function CustomerPreviewCard({ profile }: { profile: PreviewProfile }) {
     <CardShell
       icon={Eye}
       title="So sehen dich Kunden"
-      hint="Öffentlich auf pepeshows.de, sobald du freigegeben bist."
+      hint="Öffentlich auf pepeshows.com, sobald du freigegeben bist."
       tone="public"
     >
       <div className="mx-auto max-w-[240px] overflow-hidden rounded-xl border border-white/10 bg-pepe-surface">

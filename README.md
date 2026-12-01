@@ -138,7 +138,7 @@ npx vercel --prod
 ```
 
 **Vercel Environment Variables:**
-- `VITE_API_URL` = die eigene Domain, `https://pepeshows.de`
+- `VITE_API_URL` = die eigene Domain, `https://www.pepeshows.com`
 - `VITE_CLERK_PUBLISHABLE_KEY` = Clerk public key
 
 ### Backend → Vercel (gleiches Projekt, zweiter Service)
@@ -147,8 +147,8 @@ laufen als zwei Services in **einem** Vercel-Projekt (`pepe-services`,
 Framework-Preset "Services"):
 
 ```
-pepeshows.de/            -> Service "frontend" (Vite)
-pepeshows.de/api/...     -> Service "backend"  (Flask)
+www.pepeshows.com/            -> Service "frontend" (Vite)
+www.pepeshows.com/api/...     -> Service "backend"  (Flask)
 ```
 
 Beide liegen damit auf derselben Herkunft, CORS entfällt im Produktionsbetrieb.

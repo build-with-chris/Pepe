@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next'
 import pages from '@/seo/pages.json'
 
 // Muss zur Live-Domain passen. Dieselbe Angabe steht in scripts/prerender-seo.mjs.
-export const BASE_URL = 'https://www.pepeshows.de'
+export const BASE_URL = 'https://www.pepeshows.com'
 
 type Lang = 'de' | 'en'
 type PageKey = keyof typeof pages

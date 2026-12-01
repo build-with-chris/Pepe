@@ -55,7 +55,7 @@ def _send_artist_email(artist, subject: str, html: str):
 
 def _build_status_change_email(artist, req, new_status: str, comment: str = None) -> str:
     """Build HTML email notifying artist of a status change on their booking request."""
-    app_url = current_app.config.get('APP_URL', 'https://pepeshows.de')
+    app_url = current_app.config.get('APP_URL', 'https://www.pepeshows.com')
     artist_name = getattr(artist, 'name', 'Künstler:in')
     date_str = format_event_date(getattr(req, 'event_date', None))
     city = event_city(getattr(req, 'event_address', None))
